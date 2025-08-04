@@ -1,0 +1,96 @@
+/* Contenedor general */
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 2rem;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+}
+
+/* Títulos */
+h1, h2, h3 {
+  color: #333;
+}
+
+/* Formulario */
+.formulario {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+input {
+  padding: 8px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #0071e3;
+  color: white;
+}
+
+button:hover {
+  background-color: #005bb5;
+}
+
+/* Lista de tareas */
+.lista {
+  list-style: none;
+  padding: 0;
+}
+
+.tarea {
+  background-color: #fff;
+  padding: 1rem;
+  margin: 0.5rem 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.tiempo {
+  font-family: monospace;
+  color: #555;
+  margin-left: 8px;
+}
+
+.botones {
+  display: flex;
+  gap: 8px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
